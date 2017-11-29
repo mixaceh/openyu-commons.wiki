@@ -1,1 +1,1 @@
-Welcome to the openyu-commons.j wiki!
+Welcome to the openyu-commons wiki!
